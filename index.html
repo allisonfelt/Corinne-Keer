@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corinne Keer for Sales Enablement</title>
+<meta name="description" content="An application for the Sales Enablement role at Anthropic — a cover letter built as a lesson plan.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://allisonfelt.github.io/Corinne-Keer/">
+<meta property="og:title" content="Corinne Keer for Sales Enablement">
+<meta property="og:description" content="An application for the Sales Enablement role at Anthropic — a cover letter built as a lesson plan.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Corinne Keer for Sales Enablement">
+<meta name="twitter:description" content="An application for the Sales Enablement role at Anthropic — a cover letter built as a lesson plan.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+:root{
+  --paper:#F7F4ED; --paper-2:#EFEADE; --paper-3:#E7E1D2;
+  --ink:#1A1613; --ink-soft:#55504A; --ink-faint:#8B8479;
+  --rule:#E2DBCB; --rule-strong:#C7BEAB;
+  --accent:#8C3A1E; --accent-bright:#B04A26;
+  --accent-wash:rgba(140,58,30,.10); --accent-line:rgba(140,58,30,.34);
+  --c-backroads:#2F6B4F; --c-giide:#7A3D74; --c-qwerty:#33558F; --c-belong:#1F6B72;
+  --c-aj:#A0472A; --c-study:#7E6218; --c-crisis:#565B67;
+  --w-backroads:rgba(47,107,79,.13); --w-giide:rgba(122,61,116,.13); --w-qwerty:rgba(51,85,143,.13);
+  --w-belong:rgba(31,107,114,.13); --w-aj:rgba(160,71,42,.13); --w-study:rgba(126,98,24,.13);
+  --w-crisis:rgba(86,91,103,.13);
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#14120F; --paper-2:#1C1915; --paper-3:#252119;
+    --ink:#F0EBE2; --ink-soft:#B0A99D; --ink-faint:#847D72;
+    --rule:#2C2820; --rule-strong:#413B31;
+    --accent:#E9926A; --accent-bright:#F2AB88;
+    --accent-wash:rgba(233,146,106,.13); --accent-line:rgba(233,146,106,.36);
+    --c-backroads:#79C79F; --c-giide:#D096CA; --c-qwerty:#8FAAE4; --c-belong:#68C3CB;
+    --c-aj:#E9926A; --c-study:#D6B85C; --c-crisis:#A8ADBA;
+    --w-backroads:rgba(121,199,159,.15); --w-giide:rgba(208,150,202,.15); --w-qwerty:rgba(143,170,228,.15);
+    --w-belong:rgba(104,195,203,.15); --w-aj:rgba(233,146,106,.15); --w-study:rgba(214,184,92,.15);
+    --w-crisis:rgba(168,173,186,.15);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#14120F; --paper-2:#1C1915; --paper-3:#252119;
+  --ink:#F0EBE2; --ink-soft:#B0A99D; --ink-faint:#847D72;
+  --rule:#2C2820; --rule-strong:#413B31;
+  --accent:#E9926A; --accent-bright:#F2AB88;
+  --accent-wash:rgba(233,146,106,.13); --accent-line:rgba(233,146,106,.36);
+  --c-backroads:#79C79F; --c-giide:#D096CA; --c-qwerty:#8FAAE4; --c-belong:#68C3CB;
+  --c-aj:#E9926A; --c-study:#D6B85C; --c-crisis:#A8ADBA;
+  --w-backroads:rgba(121,199,159,.15); --w-giide:rgba(208,150,202,.15); --w-qwerty:rgba(143,170,228,.15);
+  --w-belong:rgba(104,195,203,.15); --w-aj:rgba(233,146,106,.15); --w-study:rgba(214,184,92,.15);
+  --w-crisis:rgba(168,173,186,.15);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--serif);font-size:19px;line-height:1.62;
+  font-variation-settings:"SOFT" 0,"WONK" 0;
+  -webkit-font-smoothing:antialiased
+}
+.wrap{max-width:76rem;margin:0 auto;padding:0 2rem 7rem}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-line);padding-bottom:1px}
+a:hover{border-bottom-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------------- utility bar ---------------- */
+.utility{
+  position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--paper) 88%,transparent);
+  backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--rule)
+}
+.utility .row{
+  max-width:76rem;margin:0 auto;padding:.55rem 2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem
+}
+.mark{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint)}
+.mark b{color:var(--ink);font-weight:600}
+.controls{display:flex;align-items:center;gap:.4rem}
+.tog{
+  font-family:var(--sans);font-size:.74rem;font-weight:600;letter-spacing:.02em;
+  color:var(--ink-soft);background:none;border:1.5px solid var(--rule-strong);
+  border-radius:999px;padding:.4rem .85rem;cursor:pointer;transition:.16s
+}
+.tog:hover{border-color:var(--accent);color:var(--accent)}
+.tog[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+
+/* ---------------- masthead ---------------- */
+.masthead{padding:4.5rem 0 0;max-width:52rem}
+.eyebrow{
+  font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--accent);margin:0
+}
+h1{
+  font-family:var(--serif);font-weight:600;font-size:clamp(3.2rem,10vw,6rem);
+  line-height:.94;margin:1.1rem 0 0;letter-spacing:-.03em;
+  font-variation-settings:"SOFT" 20,"WONK" 1
+}
+.standfirst{font-family:var(--sans);font-size:.85rem;font-weight:500;color:var(--ink-soft);margin:1.3rem 0 0}
+.links{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.6rem 0 0;padding:0;list-style:none}
+.links a{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-family:var(--sans);font-size:.84rem;font-weight:600;
+  color:var(--ink);border:1.5px solid var(--rule-strong);border-bottom-color:var(--rule-strong);
+  border-radius:999px;padding:.6rem 1.05rem;transition:.16s
+}
+.links a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.links a .ic{width:14px;height:14px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.links a.primary{border-color:var(--accent);background:var(--accent);color:var(--paper)}
+.links a.primary:hover{background:var(--accent-bright);border-color:var(--accent-bright);color:var(--paper)}
+.rule-heavy{height:5px;background:var(--ink);margin:2.4rem 0 0;border:0;border-radius:999px}
+.hello{margin:2.6rem 0 0;max-width:38rem}
+.hello p{font-size:1.2rem;line-height:1.52;margin:0 0 1.05rem;text-wrap:pretty}
+.hello p:last-child{margin-bottom:0}
+.hello strong{font-weight:600}
+
+/* ---------------- thesis ---------------- */
+.thesis{margin:3.4rem 0 0;display:grid;grid-template-columns:minmax(0,34rem) minmax(0,17rem);gap:0 3.5rem;align-items:start}
+blockquote{
+  margin:0;font-size:clamp(1.35rem,2.8vw,1.8rem);line-height:1.3;font-weight:500;
+  letter-spacing:-.015em;text-wrap:pretty;font-variation-settings:"SOFT" 20,"WONK" 1
+}
+blockquote em{
+  font-style:normal;font-weight:600;color:var(--accent);
+  background:var(--accent-wash);border-radius:999px;box-shadow:0 0 0 .26em var(--accent-wash)
+}
+.cite{font-family:var(--sans);font-size:.75rem;font-weight:500;color:var(--ink-faint);margin:1.1rem 0 0}
+.answer{
+  font-family:var(--sans);font-size:.86rem;line-height:1.62;color:var(--ink-soft);
+  border-left:3px solid var(--accent);padding:.2rem 0 .2rem 1.2rem;margin:0
+}
+.answer b{color:var(--ink);font-weight:600}
+
+/* ---------------- stat band ---------------- */
+.band{
+  margin:3.4rem 0 0;display:grid;grid-template-columns:repeat(5,1fr);
+  gap:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)
+}
+.stat{padding:1.5rem 1.4rem 1.6rem;border-left:1px solid var(--rule)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat .n{
+  font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,4vw,2.7rem);
+  line-height:1;letter-spacing:-.03em;display:block;font-variation-settings:"SOFT" 20,"WONK" 1
+}
+.stat .l{font-family:var(--sans);font-size:.76rem;line-height:1.45;color:var(--ink-soft);margin:.6rem 0 0;display:block}
+.stat.s-backroads .n{color:var(--c-backroads)} .stat.s-belong .n{color:var(--c-belong)}
+.stat.s-aj .n{color:var(--c-aj)} .stat.s-study .n{color:var(--c-study)} .stat.s-crisis .n{color:var(--c-crisis)}
+
+/* ---------------- layout with syllabus rail ---------------- */
+.body-grid{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:0 3.5rem;margin:4rem 0 0;align-items:start}
+.rail{position:sticky;top:4.2rem;font-family:var(--sans);min-width:0}
+.body-grid > main{min-width:0}
+.rail h2{font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);margin:0 0 1rem}
+.rail ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--rule)}
+.rail li{margin:0}
+.rail a{
+  display:block;font-size:.78rem;line-height:1.35;font-weight:500;color:var(--ink-faint);
+  border:0;padding:.44rem 0 .44rem .9rem;margin-left:-1px;border-left:2px solid transparent;transition:.16s
+}
+.rail a:hover{color:var(--ink)}
+.rail a.on{color:var(--accent);border-left-color:var(--accent);font-weight:600}
+.rail a .num{font-family:var(--mono);font-size:.68rem;opacity:.7;margin-right:.45rem}
+.rail .rail-note{font-size:.7rem;line-height:1.5;color:var(--ink-faint);margin:1.4rem 0 0;padding-left:.9rem}
+
+/* ---------------- modules ---------------- */
+.module{padding:0 0 3.6rem;scroll-margin-top:5rem}
+.rowhead{margin:0 0 1.3rem}
+.kicker{
+  font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-faint);margin:0 0 .55rem
+}
+.module h2{
+  font-family:var(--serif);font-weight:600;font-size:clamp(1.6rem,3.4vw,2.25rem);
+  line-height:1.14;letter-spacing:-.025em;margin:0;max-width:30ch;text-wrap:balance;
+  font-variation-settings:"SOFT" 20,"WONK" 1
+}
+.objective{
+  font-family:var(--sans);font-size:.8rem;line-height:1.55;color:var(--ink-soft);
+  background:var(--paper-2);border-radius:12px;padding:.75rem 1rem;margin:1rem 0 1.6rem;max-width:44rem
+}
+.objective b{color:var(--accent);font-weight:700;letter-spacing:.06em;font-size:.68rem;text-transform:uppercase;display:block;margin-bottom:.25rem}
+.module p{margin:0 0 1.1rem;max-width:38rem;text-wrap:pretty}
+.module p:last-child{margin-bottom:0}
+.module strong{font-weight:600}
+.src{font-family:var(--mono);font-size:.7rem;padding:.1em .42em;border-radius:5px;white-space:nowrap;font-weight:500}
+.src.backroads{color:var(--c-backroads);background:var(--w-backroads)}
+.src.giide{color:var(--c-giide);background:var(--w-giide)}
+.src.qwerty{color:var(--c-qwerty);background:var(--w-qwerty)}
+.src.belong{color:var(--c-belong);background:var(--w-belong)}
+.src.aj{color:var(--c-aj);background:var(--w-aj)}
+.src.study{color:var(--c-study);background:var(--w-study)}
+.src.crisis{color:var(--c-crisis);background:var(--w-crisis)}
+
+/* pull quote / receipt */
+.receipt{
+  font-family:var(--sans);font-size:.8rem;line-height:1.55;color:var(--ink-soft);
+  border-left:2px solid var(--rule-strong);padding-left:1rem;margin:1.6rem 0;max-width:32rem
+}
+.receipt b{display:block;font-family:var(--serif);font-size:1.5rem;font-weight:600;color:var(--ink);line-height:1;margin-bottom:.4rem;letter-spacing:-.02em}
+
+/* ---------------- figures ---------------- */
+figure{margin:2rem 0;padding:1.6rem 1.6rem 1.4rem;background:var(--paper-2);border-radius:18px;border:1px solid var(--rule)}
+figure h3{font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);margin:0}
+figure .ftitle{font-family:var(--serif);font-weight:600;font-size:1.22rem;line-height:1.25;margin:.45rem 0 .3rem;letter-spacing:-.02em}
+figcaption{font-family:var(--sans);font-size:.78rem;line-height:1.6;color:var(--ink-soft);margin:1.1rem 0 0;max-width:46rem}
+.scroller{overflow-x:auto;margin:1.2rem -.4rem 0;padding:0 .4rem .4rem}
+
+/* crosswalk grid */
+table.grid{border-collapse:collapse;font-family:var(--sans);min-width:44rem;width:100%}
+table.grid th,table.grid td{padding:.5rem .35rem;text-align:center;vertical-align:middle}
+table.grid thead th{
+  font-size:.66rem;font-weight:600;line-height:1.2;color:var(--ink-soft);
+  border-bottom:1px solid var(--rule-strong);padding-bottom:.7rem;width:8.2%
+}
+table.grid thead th:first-child{text-align:left;width:34%}
+table.grid tbody th{
+  text-align:left;font-size:.79rem;font-weight:500;color:var(--ink);
+  padding-right:1rem;line-height:1.35;border-bottom:1px solid var(--rule)
+}
+table.grid tbody td{border-bottom:1px solid var(--rule)}
+.dot{display:inline-block;width:13px;height:13px;border-radius:50%}
+.dot.d2{opacity:1}
+.dot.d1{opacity:1;background:none!important;border:2px solid currentColor;width:13px;height:13px}
+.dot.d0{width:5px;height:5px;background:var(--rule-strong)}
+.c-backroads{color:var(--c-backroads)} .c-giide{color:var(--c-giide)} .c-qwerty{color:var(--c-qwerty)}
+.c-belong{color:var(--c-belong)} .c-aj{color:var(--c-aj)} .c-study{color:var(--c-study)} .c-crisis{color:var(--c-crisis)}
+.dot.d2.c-backroads{background:var(--c-backroads)} .dot.d2.c-giide{background:var(--c-giide)}
+.dot.d2.c-qwerty{background:var(--c-qwerty)} .dot.d2.c-belong{background:var(--c-belong)}
+.dot.d2.c-aj{background:var(--c-aj)} .dot.d2.c-study{background:var(--c-study)} .dot.d2.c-crisis{background:var(--c-crisis)}
+.key{display:flex;flex-wrap:wrap;gap:1.1rem;margin:1.1rem 0 0;font-family:var(--sans);font-size:.72rem;color:var(--ink-faint)}
+.key span{display:inline-flex;align-items:center;gap:.4rem}
+.key .dot{color:var(--ink-soft)}
+.key .dot.d2{background:var(--ink-soft)}
+
+/* timeline */
+.tl{width:100%;height:auto;display:block;min-width:44rem}
+.tl text{font-family:var(--sans)}
+
+/* surfaces diagram */
+.sf{width:100%;height:auto;display:block;min-width:34rem}
+.sf text{font-family:var(--sans)}
+
+/* ---------------- gaps ---------------- */
+.gaps{list-style:none;margin:1.4rem 0 0;padding:0;max-width:40rem}
+.gaps li{
+  font-family:var(--sans);font-size:.86rem;line-height:1.6;color:var(--ink-soft);
+  padding:.9rem 0;border-top:1px solid var(--rule)
+}
+.gaps li:last-child{border-bottom:1px solid var(--rule)}
+.gaps b{display:block;font-family:var(--serif);font-size:1.02rem;font-weight:600;color:var(--ink);margin-bottom:.2rem}
+
+/* ---------------- colophon + signoff ---------------- */
+.colophon{margin:1rem 0 0;padding:1.6rem 0 0;border-top:1px solid var(--rule)}
+.colophon h2{font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);margin:0 0 .9rem}
+.colophon p{font-family:var(--sans);font-size:.8rem;line-height:1.65;color:var(--ink-soft);max-width:40rem;margin:0}
+.signoff{margin:3rem 0 0;padding:2.2rem 0 0;border-top:5px solid var(--ink)}
+.signoff p{font-size:1.3rem;line-height:1.45;max-width:34rem;margin:0 0 1.2rem;text-wrap:pretty}
+.signoff .sig{font-family:var(--serif);font-size:2rem;font-weight:600;font-style:italic;letter-spacing:-.02em;margin:0}
+
+/* ---------------- brief mode ---------------- */
+body.brief .detail{display:none}
+body.brief figure{display:none}
+body.brief .receipt{display:none}
+body.brief .module{padding-bottom:2.2rem}
+body.brief .objective{margin-bottom:0}
+
+/* ---------------- responsive ---------------- */
+@media (max-width:1000px){
+  .body-grid{grid-template-columns:minmax(0,1fr);gap:0}
+  .rail{position:static;margin:0 0 2.5rem;border-bottom:1px solid var(--rule);padding-bottom:1.5rem}
+  .rail ol{display:flex;flex-wrap:wrap;gap:.4rem;border-left:0}
+  .rail a{border-left:0;padding:.35rem .7rem;border:1px solid var(--rule);border-radius:999px;margin:0}
+  .rail a.on{border-color:var(--accent)}
+  .rail .rail-note{padding-left:0}
+  .thesis{grid-template-columns:1fr;gap:2rem}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .stat{border-left:1px solid var(--rule);border-top:1px solid var(--rule);padding-left:1.4rem}
+  .stat:first-child,.stat:nth-child(3){border-left:0;padding-left:0}
+  .stat:nth-child(-n+2){border-top:0}
+}
+@media (max-width:620px){
+  body{font-size:18px}
+  .wrap{padding:0 1.2rem 5rem}
+  .utility .row{padding:.5rem 1.2rem}
+  .band{grid-template-columns:1fr}
+  .stat{border-left:0;padding-left:0}
+  .stat:nth-child(2){border-top:1px solid var(--rule)}
+}
+@media print{
+  .utility,.rail{display:none}
+  body{font-size:11pt;background:#fff;color:#000}
+  .body-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="utility">
+  <div class="row">
+    <p class="mark"><b>Corinne Keer</b> &nbsp;/&nbsp; Sales Enablement &nbsp;/&nbsp; Anthropic</p>
+    <div class="controls">
+      <button class="tog" id="brief" aria-pressed="false">90-second version</button>
+      <button class="tog" id="theme" aria-label="Switch colour theme">Theme</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <p class="eyebrow">Application &middot; Sales Enablement &middot; Anthropic</p>
+    <h1>Corinne<br>Keer</h1>
+    <p class="standfirst">Marketing Writer &amp; Editor at Backroads &middot; Berkeley, CA &middot; corinnekeer@gmail.com</p>
+    <ul class="links">
+      <li><a class="primary" href="mailto:corinnekeer@gmail.com"><svg class="ic" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a></li>
+      <li><a href="corinne-keer-resume.pdf"><svg class="ic" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Résumé (PDF)</a></li>
+      <li><a href="#crosswalk"><svg class="ic" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 4-6"/></svg>The evidence</a></li>
+      <li><a href="#gaps"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>What I don&rsquo;t have</a></li>
+    </ul>
+    <hr class="rule-heavy">
+    <div class="hello">
+      <p>Enablement is two jobs wearing one title. Somebody has to <strong>make the material</strong> — accurate, on-voice, current, in every format the field will actually open. And somebody has to <strong>stand in the room</strong> and get it into people&rsquo;s hands in a way that changes what they do on Monday.</p>
+      <p>I have spent ten years doing the first and, quietly, most of the second. The résumé calls it writing, editing, content strategy and customer success. It has always been the same work: find out what someone needs to be able to do, then build the thing that gets them there.</p>
+    </div>
+  </header>
+
+  <section class="thesis">
+    <div>
+      <blockquote>The hard part of enablement isn&rsquo;t knowing the product. It&rsquo;s <em>writing it down in a way a busy person can act on</em> — and then saying it out loud, forty times, without it going stale.</blockquote>
+      <p class="cite">What I think this job is, before anyone tells me otherwise.</p>
+    </div>
+    <p class="answer"><b>Why me, in one line.</b> I own the copy for roughly 266 Backroads trips across three countries — web, itinerary and catalogue — while a separate part of my week is spent teaching: SAT students, a twelve-person support team I trained, and, since 2023, callers on a 988 crisis line. Content at production volume, and live facilitation when it counts. That is the enablement job.</p>
+  </section>
+
+  <section class="band" aria-label="Selected numbers">
+    <div class="stat s-backroads"><span class="n">266</span><span class="l">Backroads trips whose copy I write, edit and project-manage &mdash; France, Spain, Portugal</span></div>
+    <div class="stat s-belong"><span class="n">12</span><span class="l">Client Support Specialists whose onboarding, KPIs and day-to-day I ran at Belong</span></div>
+    <div class="stat s-study"><span class="n">6</span><span class="l">Contract writers I hired and directed at Study.com, on a brief I wrote</span></div>
+    <div class="stat s-aj"><span class="n">2.5</span><span class="l">Years teaching SAT one-to-one and in groups, and building the curriculum behind it</span></div>
+    <div class="stat s-crisis"><span class="n">3+</span><span class="l">Years on the Alameda County and 988 crisis lines, unpaid, still rostered</span></div>
+  </section>
+
+  <div class="body-grid">
+
+    <nav class="rail" aria-label="Contents">
+      <h2>Lesson plan</h2>
+      <ol>
+        <li><a href="#crosswalk"><span class="num">00</span>The evidence, mapped</a></li>
+        <li><a href="#teaching"><span class="num">01</span>Ten years of teaching</a></li>
+        <li><a href="#program"><span class="num">02</span>Building what didn&rsquo;t exist</a></li>
+        <li><a href="#content"><span class="num">03</span>Content at volume</a></li>
+        <li><a href="#pressure"><span class="num">04</span>Clarity under pressure</a></li>
+        <li><a href="#measure"><span class="num">05</span>Did it work?</a></li>
+        <li><a href="#why"><span class="num">06</span>Why Anthropic</a></li>
+        <li><a href="#gaps"><span class="num">07</span>What I don&rsquo;t have</a></li>
+      </ol>
+      <p class="rail-note">Short on time? Hit <b>90-second version</b> at the top and the page collapses to its takeaways.</p>
+    </nav>
+
+    <main>
+
+      <!-- 00 -->
+      <section class="module" id="crosswalk">
+        <header class="rowhead">
+          <p class="kicker">00 &middot; The evidence</p>
+          <h2>Where each claim actually comes from</h2>
+        </header>
+        <p class="objective"><b>Objective</b> By the end of this section you can see which parts of the job I have done before, which parts I have only done adjacent to, and where the honest blanks are.</p>
+        <p class="detail">Six capabilities the role runs on, against the seven places I have done them. A filled dot means I owned it. A ring means I did it next to someone who owned it. A small grey dot means no &mdash; and there are more of those than a cover letter would normally admit.</p>
+
+        <figure>
+          <h3>Figure 01</h3>
+          <p class="ftitle">Six capabilities &times; seven places I&rsquo;ve worked</p>
+          <div class="scroller">
+            <table class="grid">
+              <thead>
+                <tr>
+                  <th scope="col">Capability the role runs on</th>
+                  <th scope="col" class="c-backroads">Backroads<br>2022&ndash;</th>
+                  <th scope="col" class="c-giide">Giide<br>2021&ndash;22</th>
+                  <th scope="col" class="c-qwerty">QWERTY<br>2020&ndash;</th>
+                  <th scope="col" class="c-belong">Belong<br>2019&ndash;20</th>
+                  <th scope="col" class="c-aj">AJ Tutoring<br>2016&ndash;19</th>
+                  <th scope="col" class="c-study">Study.com<br>2015&ndash;16</th>
+                  <th scope="col" class="c-crisis">Crisis line<br>2023&ndash;</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Onboarding people into a role they haven&rsquo;t done</th>
+                  <td><span class="dot d0"></span></td><td><span class="dot d0"></span></td><td><span class="dot d0"></span></td>
+                  <td><span class="dot d2 c-belong"></span></td><td><span class="dot d1 c-aj"></span></td><td><span class="dot d2 c-study"></span></td><td><span class="dot d0"></span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Live facilitation, one-to-one and to a room</th>
+                  <td><span class="dot d0"></span></td><td><span class="dot d0"></span></td><td><span class="dot d0"></span></td>
+                  <td><span class="dot d2 c-belong"></span></td><td><span class="dot d2 c-aj"></span></td><td><span class="dot d1 c-study"></span></td><td><span class="dot d2 c-crisis"></span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Producing material end-to-end, at volume, on a deadline</th>
+                  <td><span class="dot d2 c-backroads"></span></td><td><span class="dot d2 c-giide"></span></td><td><span class="dot d2 c-qwerty"></span></td>
+                  <td><span class="dot d0"></span></td><td><span class="dot d1 c-aj"></span></td><td><span class="dot d2 c-study"></span></td><td><span class="dot d0"></span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Holding one voice across many surfaces and authors</th>
+                  <td><span class="dot d2 c-backroads"></span></td><td><span class="dot d2 c-giide"></span></td><td><span class="dot d1 c-qwerty"></span></td>
+                  <td><span class="dot d1 c-belong"></span></td><td><span class="dot d0"></span></td><td><span class="dot d1 c-study"></span></td><td><span class="dot d0"></span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Measuring whether the thing worked, then changing it</th>
+                  <td><span class="dot d1 c-backroads"></span></td><td><span class="dot d2 c-giide"></span></td><td><span class="dot d2 c-qwerty"></span></td>
+                  <td><span class="dot d2 c-belong"></span></td><td><span class="dot d1 c-aj"></span></td><td><span class="dot d1 c-study"></span></td><td><span class="dot d0"></span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Making a complicated thing simple enough to act on</th>
+                  <td><span class="dot d1 c-backroads"></span></td><td><span class="dot d1 c-giide"></span></td><td><span class="dot d1 c-qwerty"></span></td>
+                  <td><span class="dot d1 c-belong"></span></td><td><span class="dot d2 c-aj"></span></td><td><span class="dot d2 c-study"></span></td><td><span class="dot d2 c-crisis"></span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="key">
+            <span><span class="dot d2"></span> I owned it</span>
+            <span><span class="dot d1"></span> I did it alongside the owner</span>
+            <span><span class="dot d0"></span> Not part of that job</span>
+          </div>
+          <figcaption>Two rows are heavy on the left and empty on the right, and two are the reverse. That split is the whole argument: the making and the teaching have run in parallel for a decade, in different jobs. This role is the first one I have seen that asks for both at once.</figcaption>
+        </figure>
+      </section>
+
+      <!-- 01 -->
+      <section class="module" id="teaching">
+        <header class="rowhead">
+          <p class="kicker">01 &middot; The through-line</p>
+          <h2>I have been teaching for ten years. Only the audience changed.</h2>
+        </header>
+        <p class="objective"><b>Takeaway</b> Tutoring, team lead, health coach, crisis counsellor. Different rooms, one skill: work out what the person in front of you can already do, then close the distance.</p>
+        <p class="detail">I started at <span class="src aj">AJ Tutoring</span> in 2016, teaching the SAT one-to-one and in groups for two and a half years, and researching and writing curriculum with the rest of the staff. Teenagers are a merciless audience for enablement content. They will not read the deck. They can tell within ninety seconds whether you understand the thing you are explaining, and if you don&rsquo;t they simply stop.</p>
+        <p class="detail">At <span class="src belong">Belong</span> the audience became twelve Client Support Specialists whose onboarding and day-to-day I owned. Since 2021 I have been a certified health coach through TCCU, running one-to-one sessions on health and pain management. Since January 2023 I have been on the lines at Crisis Support Services of Alameda County, taking county and 988 calls from Californians with suicidal intent.</p>
+        <p class="detail">None of that is sales training. All of it is the same underlying motion, and the motion is the transferable part: <strong>diagnose, then meet them where they are, then leave them able to do something they couldn&rsquo;t do before.</strong></p>
+
+        <figure>
+          <h3>Figure 02</h3>
+          <p class="ftitle">Who I was teaching, and what I was making, 2015&ndash;now</p>
+          <div class="scroller">
+            <svg class="tl" viewBox="0 0 900 316" role="img" aria-label="Gantt-style timeline, December 2015 to September 2026. Upper band, making the material: Study.com, QWERTY, Giide, Backroads. Lower band, making somebody capable: AJ Tutoring, Belong, health coaching, the crisis line. The two bands overlap in every year from 2016 onward.">
+              <defs><style>
+                .rl{font-size:11px;font-weight:500;fill:var(--ink);text-anchor:end}
+                .ax{font-size:10px;fill:var(--ink-faint);font-family:var(--mono);text-anchor:middle}
+                .bandlbl{font-size:9.5px;font-weight:700;letter-spacing:.14em;fill:var(--ink-faint)}
+                .note{font-size:10px;fill:var(--ink-soft)}
+              </style></defs>
+
+              <g stroke="var(--rule)" stroke-width="1">
+                <line x1="249" y1="30" x2="249" y2="282"/><line x1="366" y1="30" x2="366" y2="282"/>
+                <line x1="484" y1="30" x2="484" y2="282"/><line x1="601" y1="30" x2="601" y2="282"/>
+                <line x1="718" y1="30" x2="718" y2="282"/><line x1="836" y1="30" x2="836" y2="282"/>
+              </g>
+
+              <text x="190" y="14" class="bandlbl">MAKING THE MATERIAL</text>
+              <g>
+                <text x="178" y="42" class="rl">Study.com</text>
+                <rect x="244" y="32" width="34" height="15" rx="5" fill="var(--c-study)"/>
+                <text x="178" y="68" class="rl">QWERTY</text>
+                <rect x="532" y="58" width="348" height="15" rx="5" fill="var(--c-qwerty)"/>
+                <text x="178" y="94" class="rl">Giide</text>
+                <rect x="572" y="84" width="59" height="15" rx="5" fill="var(--c-giide)"/>
+                <text x="178" y="120" class="rl">Backroads &mdash; 266 trips</text>
+                <rect x="631" y="110" width="249" height="15" rx="5" fill="var(--c-backroads)"/>
+              </g>
+
+              <line x1="20" y1="146" x2="880" y2="146" stroke="var(--rule-strong)" stroke-width="1" stroke-dasharray="3 4"/>
+
+              <text x="190" y="172" class="bandlbl">MAKING SOMEBODY CAPABLE</text>
+              <g>
+                <text x="178" y="200" class="rl">AJ Tutoring &mdash; SAT prep</text>
+                <rect x="283" y="190" width="142" height="15" rx="5" fill="var(--c-aj)"/>
+                <text x="178" y="226" class="rl">Belong &mdash; team of 12</text>
+                <rect x="439" y="216" width="74" height="15" rx="5" fill="var(--c-belong)"/>
+                <text x="178" y="252" class="rl">Health coaching (TCCU)</text>
+                <rect x="542" y="242" width="338" height="15" rx="5" fill="var(--c-crisis)" opacity=".55"/>
+                <text x="178" y="278" class="rl">988 / county crisis line</text>
+                <rect x="660" y="268" width="220" height="15" rx="5" fill="var(--c-crisis)"/>
+              </g>
+
+              <line x1="190" y1="290" x2="880" y2="290" stroke="var(--rule-strong)" stroke-width="1"/>
+              <g class="ax">
+                <text x="249" y="306">2016</text><text x="366" y="306">2018</text>
+                <text x="484" y="306">2020</text><text x="601" y="306">2022</text>
+                <text x="718" y="306">2024</text><text x="836" y="306">2026</text>
+              </g>
+            </svg>
+          </div>
+          <figcaption>Read it vertically, not horizontally. For the first five years the two bands alternate &mdash; make, then teach, then make. From 2021 they stop alternating and run at the same time, and they have not stopped since. That overlap is the part of my r&eacute;sum&eacute; a job title has never captured.</figcaption>
+        </figure>
+      </section>
+
+      <!-- 02 -->
+      <section class="module" id="program">
+        <header class="rowhead">
+          <p class="kicker">02 &middot; Programs</p>
+          <h2>Once, I noticed a team was missing and went and built it</h2>
+        </header>
+        <p class="objective"><b>Takeaway</b> At Belong I spotted a gap in how open houses were covered, argued for a new team, then wrote and ran the hiring and training strategy that stood it up. That is the closest thing on my résumé to launching an enablement program, and it is the part I am proudest of.</p>
+        <p class="detail">I was hired at <span class="src belong">Belong</span> in April 2019 to manage client accounts, and promoted to Team Lead that June. The formal remit was KPIs, onboarding and day-to-day operations for twelve Client Support Specialists.</p>
+        <p class="detail">The informal one was noticing that open houses were being covered by people whose actual job was something else. So I made the case for a dedicated Open Home Coordinators team, and when it was approved I developed and implemented the hiring and training strategy behind it &mdash; deciding what a good hire looked like, what the new coordinators needed to know on day one, and how we would get them there.</p>
+        <p class="receipt"><b>0 &rarr; 1</b> A team that did not exist, defined, staffed and trained. Nobody handed me a curriculum for it, because there wasn&rsquo;t one.</p>
+        <p class="detail">Enablement teams get asked to do this constantly: a new segment, a new product surface, a new motion, and no existing material. I have done the version of that where you also have to convince someone it is worth doing.</p>
+      </section>
+
+      <!-- 03 -->
+      <section class="module" id="content">
+        <header class="rowhead">
+          <p class="kicker">03 &middot; Production</p>
+          <h2>One message, four surfaces, 266 times a year</h2>
+        </header>
+        <p class="objective"><b>Takeaway</b> My day job is a content operation at real volume: one source of truth per trip, rendered into web, itinerary and catalogue, kept consistent with a house voice, on a print deadline that does not move.</p>
+        <p class="detail">At <span class="src backroads">Backroads</span> I write, proofread and project-manage all the copy for the France, Spain and Portugal trips &mdash; around 266 of them &mdash; across the webpage, the itinerary and the printed catalogue. The same trip has to be true in all three places, at three different lengths, for three different moments in someone&rsquo;s decision.</p>
+        <p class="detail">Alongside that I write monthly marketing emails, ads, blog posts and guest communications with the wider marketing team, which is where the voice question gets real: consistency is not a style guide, it is a hundred small judgement calls a week made the same way by different people.</p>
+
+        <figure>
+          <h3>Figure 03</h3>
+          <p class="ftitle">The shape of the problem is identical in enablement</p>
+          <div class="scroller">
+            <svg class="sf" viewBox="0 0 760 260" role="img" aria-label="Diagram: a single source of truth on the left fans out into four surfaces on the right — long-form, short-form, live and reference — with a note that the enablement version has the same shape.">
+              <defs><style>
+                .n{font-size:12px;font-weight:600;fill:var(--ink)}
+                .s{font-size:10.5px;fill:var(--ink-soft)}
+                .t{font-size:9.5px;font-weight:700;letter-spacing:.12em;fill:var(--ink-faint)}
+              </style></defs>
+
+              <text x="20" y="24" class="t">ONE SOURCE OF TRUTH</text>
+              <rect x="20" y="98" width="150" height="62" rx="12" fill="var(--w-backroads)" stroke="var(--c-backroads)" stroke-width="1.5"/>
+              <text x="36" y="124" class="n" fill="var(--c-backroads)">The trip</text>
+              <text x="36" y="142" class="s">what is actually true</text>
+
+              <g stroke="var(--rule-strong)" stroke-width="1.5" fill="none">
+                <path d="M170 129 C 250 129, 250 42, 330 42"/>
+                <path d="M170 129 C 250 129, 250 100, 330 100"/>
+                <path d="M170 129 C 250 129, 250 158, 330 158"/>
+                <path d="M170 129 C 250 129, 250 216, 330 216"/>
+              </g>
+
+              <text x="330" y="24" class="t">FOUR SURFACES, ONE VOICE</text>
+              <g>
+                <rect x="330" y="24" width="200" height="36" rx="9" fill="var(--paper-3)"/>
+                <text x="344" y="47" class="n">Catalogue &mdash; long form</text>
+                <rect x="330" y="82" width="200" height="36" rx="9" fill="var(--paper-3)"/>
+                <text x="344" y="105" class="n">Webpage &mdash; scannable</text>
+                <rect x="330" y="140" width="200" height="36" rx="9" fill="var(--paper-3)"/>
+                <text x="344" y="163" class="n">Itinerary &mdash; in the field</text>
+                <rect x="330" y="198" width="200" height="36" rx="9" fill="var(--paper-3)"/>
+                <text x="344" y="221" class="n">Email &mdash; one thing, now</text>
+              </g>
+
+              <line x1="560" y1="24" x2="560" y2="234" stroke="var(--rule)" stroke-width="1" stroke-dasharray="4 4"/>
+              <text x="580" y="24" class="t">THE ENABLEMENT VERSION</text>
+              <text x="580" y="47" class="s">Certification &amp; deep dive</text>
+              <text x="580" y="105" class="s">Wiki / LMS module</text>
+              <text x="580" y="163" class="s">Battlecard, in the call</text>
+              <text x="580" y="221" class="s">Launch email to the field</text>
+            </svg>
+          </div>
+          <figcaption>I am not claiming a catalogue is a battlecard. I am claiming the failure mode is the same one: four artefacts drift, the field trusts the one that is wrong, and the fix is editorial discipline rather than more content.</figcaption>
+        </figure>
+      </section>
+
+      <!-- 04 -->
+      <section class="module" id="pressure">
+        <header class="rowhead">
+          <p class="kicker">04 &middot; Facilitation</p>
+          <h2>The hardest live facilitation I do is the unpaid kind</h2>
+        </header>
+        <p class="objective"><b>Takeaway</b> Since January 2023 I have taken county and 988 crisis calls from Californians with suicidal intent. It taught me to hold a structure while a conversation goes somewhere I did not plan for &mdash; which is most of what happens when you actually train a room.</p>
+        <p class="detail">Every enablement session I have sat through as a participant went off-script within ten minutes, because someone in the room had a live deal and a real question. The skill is not the deck. The skill is staying useful when the plan is gone.</p>
+        <p class="detail"><span class="src crisis">Crisis Support Services of Alameda County</span> trained me in exactly that, at stakes I will never meet in a conference room: listen for what is actually being asked, resist the urge to fill silence, keep hold of the structure without turning it into a script, and be genuinely calm rather than performing calm. Three years on, still rostered.</p>
+        <p class="detail">The health-coaching certification I hold through TCCU is the gentler version of the same discipline &mdash; one-to-one sessions where the person, not the curriculum, sets the pace.</p>
+      </section>
+
+      <!-- 05 -->
+      <section class="module" id="measure">
+        <header class="rowhead">
+          <p class="kicker">05 &middot; Measurement</p>
+          <h2>I have never been allowed to ship and walk away</h2>
+        </header>
+        <p class="objective"><b>Takeaway</b> Audit, strategy, ship, measure, revise &mdash; at Study.com, QWERTY and Giide the loop was the job, not a nice-to-have. Enablement lives or dies on the same loop.</p>
+        <p class="detail">At <span class="src study">Study.com</span> I wrote content, lesson and course titles against SEO research, hired and oversaw six contract writers, and researched where the catalogue was thin &mdash; which is what produced a new set of career development courses. The research led to the product, not the other way round.</p>
+        <p class="detail">At <span class="src qwerty">QWERTY</span> I ran a full blog audit and keyword research, then presented an optimised strategy off the findings and wrote the long-form articles to execute it. At <span class="src giide">Giide</span> I wrote the new homepage, FAQ and product-portal messaging, ran the Medium page and social accounts, and executed and analysed email campaigns in HubSpot and Mailchimp.</p>
+        <p class="receipt"><b>Audit &rarr; strategy &rarr; ship &rarr; read the numbers &rarr; change it</b> Three companies, same loop. Swap &ldquo;pageviews&rdquo; for &ldquo;ramp time&rdquo; and it is the enablement scorecard.</p>
+      </section>
+
+      <!-- 06 -->
+      <section class="module" id="why">
+        <header class="rowhead">
+          <p class="kicker">06 &middot; Why here</p>
+          <h2>Why Anthropic, specifically</h2>
+        </header>
+        <p class="objective"><b>Takeaway</b> Anthropic sells something most buyers cannot yet evaluate. That makes the explaining load unusually high, and puts enablement unusually close to the actual product.</p>
+        <p class="detail">Most enablement content is about a product the buyer already broadly understands. That is not true here. The field is being asked to explain a capability that is genuinely new, changes every few months, and comes with real limits that a good seller has to be willing to name. Getting that right is a writing and teaching problem before it is a sales problem.</p>
+        <p class="detail">The safety commitment matters to me for an unglamorous reason: it makes accuracy a requirement rather than a preference. I would rather work somewhere that treats overclaiming as a defect. Ten years of editing other people&rsquo;s copy has left me with a reflex for the sentence that is doing more work than the facts support &mdash; and three years on a crisis line has left me with no appetite for telling people what they want to hear.</p>
+      </section>
+
+      <!-- 07 -->
+      <section class="module" id="gaps">
+        <header class="rowhead">
+          <p class="kicker">07 &middot; The gaps</p>
+          <h2>What I don&rsquo;t have</h2>
+        </header>
+        <p class="objective"><b>Takeaway</b> Four honest blanks, and what I would do about each in my first quarter. You will find these out in week two anyway; better that I say them first.</p>
+        <ul class="gaps">
+          <li><b>I have not carried a quota.</b> I have led a customer-facing team and owned its KPIs, but I have never sat in a sales seat. I would want to ride along on real calls before I wrote a word of training, and I would expect to be corrected often at first.</li>
+          <li><b>I have not administered an LMS.</b> I have run campaigns and content ops in HubSpot and Mailchimp, so the tooling shape is familiar &mdash; course structure, exams, completion tracking and reporting are not. This is the easiest gap on the list to close and I would close it early.</li>
+          <li><b>I have not sold or supported enterprise software.</b> My complex-product experience is travel, edtech and a startup content platform. What I bring instead is unusual range in explaining unfamiliar things to people who did not ask for a lecture.</li>
+          <li><b>My AI experience is as a user, not a builder.</b> I use these tools in my own writing work. I have not shipped AI product training. I would rather say that plainly than dress up a hobby as a credential.</li>
+        </ul>
+      </section>
+
+      <section class="colophon">
+        <h2>Colophon</h2>
+        <p>One hand-written <span style="font-family:var(--mono);font-size:.9em">index.html</span>, no framework and no build step. Type is Fraunces, Inter and IBM Plex Mono. Both figures are inline SVG on a shared grid &mdash; no charting library. Light and dark themes are CSS custom properties; the reading toggle is about thirty lines of vanilla JavaScript. Every number on this page comes from the résumé linked at the top, and nothing is claimed here that is not on it.</p>
+      </section>
+
+      <section class="signoff">
+        <p>If any of this is useful, I would like to talk about the part you are actually stuck on &mdash; not the part that is easy to write a job description about.</p>
+        <p class="sig">Corinne Keer</p>
+        <p style="font-family:var(--sans);font-size:.82rem;color:var(--ink-soft);max-width:34rem;margin:1rem 0 0">
+          <a href="mailto:corinnekeer@gmail.com">corinnekeer@gmail.com</a> &middot; <a href="corinne-keer-resume.pdf">résumé</a> &middot; Berkeley, California
+        </p>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* ---- reading mode ---- */
+  var brief = document.getElementById('brief');
+  brief.addEventListener('click', function(){
+    var on = document.body.classList.toggle('brief');
+    brief.setAttribute('aria-pressed', on ? 'true' : 'false');
+    brief.textContent = on ? 'Full version' : '90-second version';
+  });
+
+  /* ---- theme ---- */
+  var theme = document.getElementById('theme');
+  theme.addEventListener('click', function(){
+    var cur = document.documentElement.getAttribute('data-theme');
+    if(!cur){
+      cur = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.setAttribute('data-theme', cur === 'dark' ? 'light' : 'dark');
+  });
+
+  /* ---- scroll spy ---- */
+  var links = [].slice.call(document.querySelectorAll('.rail a'));
+  var map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var seen = {};
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ seen[e.target.id] = e.isIntersecting ? e.intersectionRatio : 0; });
+    var best = null, bestV = 0;
+    Object.keys(seen).forEach(function(id){ if(seen[id] > bestV){ bestV = seen[id]; best = id; } });
+    links.forEach(function(a){ a.classList.remove('on'); });
+    if(best && map[best]) map[best].classList.add('on');
+  }, { rootMargin: '-15% 0px -55% 0px', threshold: [0, .25, .5, 1] });
+  [].slice.call(document.querySelectorAll('.module')).forEach(function(s){ obs.observe(s); });
+})();
+</script>
+</body>
+</html>
