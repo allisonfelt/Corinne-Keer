@@ -6,198 +6,126 @@
 <title>Weekend in Oakland</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --ink:#3b2a2f; --soft:#7a6168; --accent:#e4572e; --pink:#ffd6e0; --peach:#ffe3cc;
-    --butter:#fff1b8; --mint:#d4f0e0; --sky:#d6ebff; --lilac:#e8dcff; --bg:#fff8f3;
-  }
+  :root { --ink:#1f2a27; --soft:#6b716e; --green:#2f4a42; --rule:#d9d3c7; --paper:#f7f4ee; }
   * { box-sizing:border-box; }
-  body { margin:0; color:var(--ink);
-    font:17px/1.45 "Fredoka", -apple-system, system-ui, sans-serif;
-    background:var(--bg);
-    background-image: radial-gradient(#f6d7dd 1.4px, transparent 1.6px);
-    background-size: 22px 22px; }
-  main { max-width:540px; margin:0 auto; padding:44px 24px 60px; position:relative; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+    font:15px/1.55 "Inter", -apple-system, system-ui, sans-serif; }
+  main { max-width:620px; margin:0 auto; padding:56px 28px 64px; }
 
-  .hello { text-align:center; margin-bottom:26px; }
-  .eyebrow { display:inline-block; font-size:14px; font-weight:600; letter-spacing:.06em; text-transform:uppercase;
-    background:var(--butter); padding:4px 14px; border-radius:999px; transform:rotate(-2deg); }
-  h1 { font-family:"Caveat", cursive; font-size:64px; line-height:1; margin:10px 0 0; color:var(--accent); }
-  h1 .moon { font-family:"Fredoka"; font-size:38px; vertical-align:12px; }
-  .sub { color:var(--soft); margin:4px 0 0; font-size:16px; }
+  header { text-align:center; padding-bottom:22px; border-bottom:1px solid var(--ink); }
+  .kicker { font-size:11px; font-weight:600; letter-spacing:.24em; text-transform:uppercase; color:var(--green); margin:0; }
+  h1 { font-family:"Cormorant Garamond", Georgia, serif; font-weight:500; font-size:58px; line-height:1;
+    margin:12px 0 10px; letter-spacing:-.01em; }
+  h1 em { font-style:italic; color:var(--green); }
+  .dek { font-family:"Cormorant Garamond", Georgia, serif; font-style:italic; font-size:19px; color:var(--soft); margin:0; }
 
-  .card { position:relative; background:#fff; border-radius:24px; padding:22px 24px 20px 24px; margin-bottom:20px;
-    border:2.5px solid var(--ink); box-shadow:5px 5px 0 var(--ink); }
-  .card:nth-of-type(odd)  { transform:rotate(-.6deg); }
-  .card:nth-of-type(even) { transform:rotate(.6deg); }
-  .tape { position:absolute; top:-12px; left:50%; width:86px; height:24px; margin-left:-43px;
-    background:rgba(255,214,224,.85); border-left:2px dashed rgba(255,255,255,.8); border-right:2px dashed rgba(255,255,255,.8);
-    transform:rotate(-3deg); }
-  .card.c2 .tape { background:rgba(212,240,224,.9); transform:rotate(2deg); }
-  .card.c3 .tape { background:rgba(232,220,255,.9); transform:rotate(-1deg); }
-  .card.c4 .tape { background:rgba(255,241,184,.95); transform:rotate(3deg); }
-  .card.c5 .tape { background:rgba(214,235,255,.95); transform:rotate(-2deg); }
-  .card.c6 .tape { background:rgba(255,227,204,.95); transform:rotate(1deg); }
+  .item { display:grid; grid-template-columns:92px 1fr auto; gap:0 22px; padding:20px 0; border-bottom:1px solid var(--rule); }
+  .when { font-size:11px; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--green); padding-top:6px; line-height:1.45; }
+  .when span { display:block; color:var(--soft); font-weight:500; letter-spacing:.12em; }
+  h2 { font-family:"Cormorant Garamond", Georgia, serif; font-weight:600; font-size:27px; line-height:1.1; margin:0 0 4px; }
+  .tag { font-family:"Inter"; font-size:10px; font-weight:600; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--soft); border:1px solid var(--rule); padding:2px 7px; border-radius:2px; vertical-align:5px; margin-left:10px; }
+  .meta { margin:0; color:var(--soft); }
+  .meta a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--rule); }
+  .guests { margin:8px 0 0; font-size:13.5px; color:var(--ink); }
+  .guests b { font-weight:600; font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--green); margin-right:8px; }
+  .guests i { color:var(--soft); }
+  .logo { width:64px; align-self:center; }
 
-  .row { display:flex; gap:14px; align-items:flex-start; }
-  .sticker { flex:none; width:54px; height:54px; border-radius:50%; display:flex; align-items:center; justify-content:center;
-    font-size:28px; border:2.5px solid var(--ink); }
-  .c1 .sticker { background:var(--pink); } .c2 .sticker { background:var(--mint); }
-  .c3 .sticker { background:var(--lilac); } .c4 .sticker { background:var(--butter); } .c5 .sticker { background:var(--sky); } .c6 .sticker { background:var(--peach); }
-  .txt { flex:1; min-width:0; }
-  .time { font-size:14px; font-weight:600; color:var(--accent); margin:0; text-transform:uppercase; letter-spacing:.04em; }
-  h2 { font-size:24px; font-weight:700; margin:0 0 4px; line-height:1.15; }
-  p { margin:0 0 8px; }
-  a { color:var(--accent); font-weight:600; text-decoration:none; border-bottom:2px dotted var(--accent); }
-  .logo { position:absolute; top:16px; right:18px; width:62px; transform:rotate(6deg); }
-  .c1 h2, .c1 .time { padding-right:66px; }
+  .map { padding:22px 0 6px; }
+  .map svg { display:block; width:100%; height:auto; }
+  .map p { margin:6px 0 0; text-align:center; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--soft); }
 
-  .people { display:flex; flex-wrap:wrap; gap:7px; margin-top:10px; }
-  .chip { border-radius:999px; padding:3px 12px; font-size:15px; font-weight:500; border:2px solid var(--ink); }
-  .chip:nth-child(6n+1){background:var(--pink)} .chip:nth-child(6n+2){background:var(--mint)}
-  .chip:nth-child(6n+3){background:var(--butter)} .chip:nth-child(6n+4){background:var(--lilac)}
-  .chip:nth-child(6n+5){background:var(--sky)} .chip:nth-child(6n+6){background:var(--peach)}
-  .chip.open { background:#fff !important; border-style:dashed; color:var(--soft); }
-  .maybe { display:inline-block; font-family:"Caveat"; font-size:22px; color:var(--soft); transform:rotate(-4deg); margin-left:4px; }
-
-  .mapcard { padding:14px 14px 12px; }
-  .mapcard svg { display:block; width:100%; height:auto; }
-  .mapcard .cap { font-family:"Caveat"; font-size:22px; text-align:center; margin:6px 0 0; color:var(--soft); }
-
-  footer { text-align:center; font-family:"Caveat"; font-size:30px; color:var(--accent); margin-top:24px; }
-  .spark { position:absolute; font-size:22px; }
+  footer { margin-top:18px; text-align:center; font-family:"Cormorant Garamond", Georgia, serif; font-style:italic; font-size:18px; color:var(--soft); }
 
   @page { size: letter; margin: 0; }
   @media print {
     html, body { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-    main { max-width:660px; padding:20px 44px 0; }
-    .hello { margin-bottom:10px; }
-    h1 { font-size:46px; margin-top:6px; }
-    .sub { font-size:14px; margin-top:0; }
-    .card { padding:11px 20px 9px; margin-bottom:13px; box-shadow:4px 4px 0 var(--ink); }
-    .sticker { width:42px; height:42px; font-size:21px; }
-    h2 { font-size:20px; margin-bottom:2px; }
-    .maybe { font-size:19px; }
-    p { margin-bottom:4px; font-size:15.5px; }
-    .people { margin-top:6px; }
-    .chip { font-size:14px; padding:2px 10px; }
-    .logo { width:56px; }
-    .mapcard svg { height:140px; width:auto; margin:0 auto; }
-    .mapcard .cap { font-size:19px; margin-top:2px; }
-    footer { margin-top:2px; font-size:24px; }
-    .spark { display:none; }
+    main { max-width:680px; padding:48px 52px 0; }
+    .item { padding:16px 0; }
+    .map svg { height:170px; width:auto; margin:0 auto; }
   }
 </style>
 </head>
 <body>
 <main>
-  <span class="spark" style="top:40px;left:18px;transform:rotate(-12deg)">✨</span>
-  <span class="spark" style="top:86px;right:20px;transform:rotate(14deg)">💌</span>
+  <header>
+    <p class="kicker">Friday, December 18 &nbsp;·&nbsp; Saturday, December 19</p>
+    <h1>An evening in <em>Oakland</em></h1>
+    <p class="dek">An event, dinner, a nightcap, and a slow morning after.</p>
+  </header>
 
-  <div class="hello">
-    <span class="eyebrow">Fri Dec 18 → Sat Dec 19</span>
-    <h1>girls' night in Oakland <span class="moon">🌙</span></h1>
-    <p class="sub">an event, dinner, drinks, sleepover, coffee (some maybes)</p>
-  </div>
-
-  <section class="card c6">
-    <span class="tape"></span>
-    <div class="row">
-      <div class="sticker">🎟️</div>
-      <div class="txt">
-        <p class="time">Friday · before dinner <span class="maybe">Corinne's pick, maybe!</span></p>
-        <h2>A Luma event</h2>
-        <p>Details TBD · <a href="https://luma.com/dp4a8t7x">luma.com/dp4a8t7x</a></p>
-      </div>
+  <section class="item">
+    <div class="when">Friday<span>Before dinner</span></div>
+    <div>
+      <h2>Luma event<span class="tag">Tentative</span></h2>
+      <p class="meta">Corinne's suggestion. Details to follow. <a href="https://luma.com/dp4a8t7x">luma.com/dp4a8t7x</a></p>
     </div>
+    <div></div>
   </section>
 
-  <section class="card c1">
-    <span class="tape"></span>
+  <section class="item">
+    <div class="when">Friday<span>7:45 PM</span></div>
+    <div>
+      <h2>Dinner at Sirene</h2>
+      <p class="meta">3308 Grand Avenue, Oakland &nbsp;·&nbsp; <a href="https://sirene-oak.com">sirene-oak.com</a></p>
+      <p class="guests"><b>Party of six</b>Camille, Corinne, Allison, Bec, Andriena <i>and one open seat</i></p>
+    </div>
     <img class="logo" src="sirene-logo.png" alt="Sirene">
-    <div class="row">
-      <div class="sticker">🦪</div>
-      <div class="txt">
-        <p class="time">Friday · 7:45 PM</p>
-        <h2>Dinner at Sirene</h2>
-        <p>3308 Grand Ave · table for 6 · <a href="https://sirene-oak.com">sirene-oak.com</a></p>
-        <div class="people">
-          <span class="chip">Camille</span><span class="chip">Corinne</span><span class="chip">Allison</span>
-          <span class="chip">Bec</span><span class="chip">Andriena</span><span class="chip open">+1 open seat ♡</span>
-        </div>
-      </div>
-    </div>
   </section>
 
-  <section class="card c2">
-    <span class="tape"></span>
-    <div class="row">
-      <div class="sticker">🍸</div>
-      <div class="txt">
-        <p class="time">After dinner <span class="maybe">maybe!</span></p>
-        <h2>Drinks at There/There</h2>
-        <p>468 25th St · <a href="https://maps.app.goo.gl/LisYv2pjam3gntFXA">open in Maps</a></p>
-      </div>
+  <section class="item">
+    <div class="when">Friday<span>After dinner</span></div>
+    <div>
+      <h2>Drinks at There/There<span class="tag">Tentative</span></h2>
+      <p class="meta">468 25th Street, Oakland &nbsp;·&nbsp; <a href="https://maps.app.goo.gl/LisYv2pjam3gntFXA">Directions</a></p>
     </div>
+    <div></div>
   </section>
 
-  <section class="card c3">
-    <span class="tape"></span>
-    <div class="row">
-      <div class="sticker">🛌</div>
-      <div class="txt">
-        <p class="time">Friday night</p>
-        <h2>Sleepover at Corinne's</h2>
-        <p>454 Weldon Ave · pajamas required</p>
-        <div class="people">
-          <span class="chip">Corinne</span><span class="chip">Camille</span><span class="chip">Allison</span>
-        </div>
-      </div>
+  <section class="item">
+    <div class="when">Friday<span>Late</span></div>
+    <div>
+      <h2>Staying at Corinne's</h2>
+      <p class="meta">454 Weldon Avenue, Oakland</p>
+      <p class="guests"><b>Staying over</b>Corinne, Camille, Allison</p>
     </div>
+    <div></div>
   </section>
 
-  <section class="card c4">
-    <span class="tape"></span>
-    <div class="row">
-      <div class="sticker">☕</div>
-      <div class="txt">
-        <p class="time">Saturday morning <span class="maybe">maybe!</span></p>
-        <h2>Coffee at Sirene</h2>
-        <p>Back to 3308 Grand Ave for round two</p>
-      </div>
+  <section class="item">
+    <div class="when">Saturday<span>Morning</span></div>
+    <div>
+      <h2>Coffee at Sirene<span class="tag">Tentative</span></h2>
+      <p class="meta">Back to 3308 Grand Avenue</p>
     </div>
+    <div></div>
   </section>
 
-  <section class="card c5 mapcard">
-    <span class="tape"></span>
-    <svg viewBox="0 0 470 230" role="img" aria-label="Map of the night: There/There, Sirene, Corinne's" style="font-family:Fredoka,system-ui,sans-serif">
-      <rect width="470" height="230" rx="16" fill="#fff4ec"/>
-      <!-- Lake Merritt -->
-      <path d="M140 230 C128 198 150 168 196 163 C242 159 264 184 252 208 C246 220 252 226 258 230 Z" fill="#cfe7f5" stroke="#3b2a2f" stroke-width="2"/>
-      <text x="198" y="207" font-size="13" fill="#3b2a2f" text-anchor="middle">Lake Merritt 🦆</text>
-      <!-- Streets -->
-      <path d="M70 0 L70 230" stroke="#f1d9cf" stroke-width="9" stroke-linecap="round"/>
-      <path d="M0 148 L150 156 C200 156 240 146 300 136 L366 126 L470 92" stroke="#f1d9cf" stroke-width="11" fill="none" stroke-linecap="round"/>
-      <text x="80" y="196" font-size="12" fill="#7a6168">Broadway</text>
-      <text x="290" y="160" font-size="12" fill="#7a6168">Grand Ave</text>
-      <!-- Route -->
-      <path d="M62 110 C150 86 300 96 366 126 M366 126 C390 116 405 96 415 84" stroke="#e4572e" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" fill="none"/>
-      <!-- Pins -->
-      <g font-size="14" font-weight="700">
-        <g transform="translate(366 126)"><path d="M0 0 C-10 -14 -14 -19 -14 -26 A14 14 0 1 1 14 -26 C14 -19 10 -14 0 0Z" fill="#ffb3c6" stroke="#3b2a2f" stroke-width="2"/><text y="-21" fill="#3b2a2f" text-anchor="middle">1</text></g>
-        <text x="345" y="110" fill="#3b2a2f" text-anchor="end">Sirene</text>
-        <g transform="translate(62 110)"><path d="M0 0 C-10 -14 -14 -19 -14 -26 A14 14 0 1 1 14 -26 C14 -19 10 -14 0 0Z" fill="#a8e6c4" stroke="#3b2a2f" stroke-width="2"/><text y="-21" fill="#3b2a2f" text-anchor="middle">2</text></g>
-        <text x="84" y="98" fill="#3b2a2f">There/There</text>
-        <g transform="translate(415 84)"><path d="M0 0 C-10 -14 -14 -19 -14 -26 A14 14 0 1 1 14 -26 C14 -19 10 -14 0 0Z" fill="#cdb8ff" stroke="#3b2a2f" stroke-width="2"/><text y="-21" fill="#3b2a2f" text-anchor="middle">3</text></g>
-        <text x="372" y="28" fill="#3b2a2f">Corinne's</text>
+  <section class="map">
+    <svg viewBox="0 0 560 200" role="img" aria-label="Map: There/There, Sirene, Corinne's" style="font-family:Inter,system-ui,sans-serif">
+      <path d="M170 200 C158 168 180 140 228 136 C276 132 300 156 288 180 C282 192 288 196 294 200 Z" fill="#e4e8e2" stroke="#9aa59f" stroke-width="1"/>
+      <text x="230" y="178" font-size="10" fill="#6b716e" text-anchor="middle" letter-spacing="1.5">LAKE MERRITT</text>
+      <path d="M90 0 L90 200" stroke="#cfc8ba" stroke-width="1.2"/>
+      <path d="M0 128 L170 136 C230 136 280 126 350 116 L430 106 L560 70" stroke="#cfc8ba" stroke-width="1.2" fill="none"/>
+      <text x="98" y="190" font-size="9" fill="#9a9a94" letter-spacing="1.5">BROADWAY</text>
+      <text x="320" y="138" font-size="9" fill="#9a9a94" letter-spacing="1.5">GRAND AVE</text>
+      <path d="M80 92 C180 66 350 76 430 106 M430 106 C452 96 470 80 482 66" stroke="#2f4a42" stroke-width="1" stroke-dasharray="3 4" fill="none"/>
+      <g fill="#1f2a27" font-family="Cormorant Garamond, serif" font-size="16" font-weight="600">
+        <circle cx="430" cy="106" r="5" fill="#2f4a42"/>
+        <text x="420" y="94" text-anchor="end">Sirene</text>
+        <circle cx="80" cy="92" r="5" fill="#f7f4ee" stroke="#2f4a42" stroke-width="1.5"/>
+        <text x="96" y="80">There/There</text>
+        <circle cx="482" cy="66" r="5" fill="#2f4a42"/>
+        <text x="494" y="54">Corinne's</text>
       </g>
-      <text x="440" y="214" font-size="18">💖</text>
     </svg>
-    <p class="cap">pins are approximate · tap the links for directions</p>
+    <p>Not to scale &nbsp;·&nbsp; Open circle marks a tentative stop</p>
   </section>
 
-  <footer>see you there ✨</footer>
+  <footer>See you there.</footer>
 </main>
 </body>
 </html>
