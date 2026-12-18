@@ -33,6 +33,9 @@
   .guests b { font-weight:600; font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--green); margin-right:8px; }
   .guests i { color:var(--soft); }
   .logo { width:64px; align-self:center; }
+  .opt { margin:5px 0 0; color:var(--soft); font-size:14px; }
+  .opt b { color:var(--ink); font-weight:600; }
+  .opt a { color:var(--ink); text-decoration:none; border-bottom:1px solid var(--rule); }
 
   .map { padding:22px 0 6px; }
   .map svg { display:block; width:100%; height:auto; }
@@ -46,12 +49,12 @@
     main { max-width:680px; padding:34px 52px 0; }
     header { padding-bottom:16px; }
     h1 { font-size:52px; margin:8px 0 6px; }
-    .item { padding:11px 0; }
+    .item { padding:10px 0; }
     h2 { font-size:25px; }
     .guests { margin-top:4px; }
     .logo { width:56px; }
     .map { padding:10px 0 0; }
-    .map svg { height:160px; width:auto; margin:0 auto; }
+    .map svg { height:140px; width:auto; margin:0 auto; }
     footer { margin-top:8px; }
   }
 </style>
@@ -67,9 +70,9 @@
   <section class="item">
     <div class="when">Friday<span>6 PM</span></div>
     <div>
-      <h2>Happy hour at Lake Chalet<span class="tag">Tentative</span></h2>
-      <p class="meta">1520 Lakeside Drive, on Lake Merritt &nbsp;·&nbsp; (510) 208-5253</p>
-      <p class="guests"><b>The order</b>Drinks and fries, then on to Sirene</p>
+      <h2>Happy hour<span class="tag">Pick one</span></h2>
+      <p class="opt"><b>Lake Chalet</b> &nbsp;Drinks and fries on Lake Merritt. 1520 Lakeside Drive</p>
+      <p class="opt"><b>Oakland Review of Books Holiday Party</b> &nbsp;6:30 PM, Oakland United Beerworks, Jack London Square &nbsp;·&nbsp; <a href="https://luma.com/dp4a8t7x">RSVP</a></p>
     </div>
     <div></div>
   </section>
@@ -116,7 +119,7 @@
     <div class="when">Saturday<span>Morning</span></div>
     <div>
       <h2>Grand Lake Farmers Market<span class="tag">Tentative</span></h2>
-      <p class="meta">Splash Pad Park, 746 Grand Avenue &nbsp;·&nbsp; 9 AM–2 PM, steps from Sirene</p>
+      <p class="meta">Splash Pad Park, 746 Grand Avenue &nbsp;·&nbsp; 9 AM–2 PM</p>
     </div>
     <div></div>
   </section>
@@ -146,6 +149,8 @@
         <text x="96" y="80">There/There</text>
         <circle cx="176" cy="160" r="5" fill="#f7f4ee" stroke="#2f4a42" stroke-width="1.5"/>
         <text x="186" y="154">Lake Chalet</text>
+        <circle cx="90" cy="190" r="5" fill="#f7f4ee" stroke="#2f4a42" stroke-width="1.5"/>
+        <text x="80" y="194" text-anchor="end">Book party</text>
         <circle cx="482" cy="66" r="5" fill="#2f4a42"/>
         <text x="494" y="54">Corinne's</text>
       </g>
